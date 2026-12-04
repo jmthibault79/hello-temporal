@@ -1,0 +1,29 @@
+Learning notes for Temporal and Durable Execution 
+
+https://docs.temporal.io/evaluate/understanding-temporal
+
+"If something goes wrong, like a power outage, it guarantees that your application can pick up right where it left off. It's like having the ultimate autosave."
+
+what?  how?  Does it work as the "outer layer" of a program / system, and you develop inside it?  (I'll read on)
+
+Workflows are sequences of Activities (steps, jobs, tasks, functions, etc).
+
+Activities are things that can fail, often because they depend on external systems.
+
+If you're only doing one thing, you can use a Standalone Activity.
+
+The Temporal Service runs alongside the application, and "maintains a meticulous record of every step in your Workflows" - aha, maybe like a DB log.
+
+Temporal Service orchestrates Workers, which run on your servers, or serverless in Cloud Run and friends.
+
+Workers poll from Task Queues, and they take Tasks to work on.  (what's a Task? advance a Workflow one step, or attempt an Activity.  or a third thing called a Nexus which I'll ignore for now)
+
+Event History is the durable log of Events for a Workflow
+
+brew install temporal
+temporal server start-dev
+
+yep, web UI works, nothing running of course
+
+completed the quickstart tutorial and observed the key behavior: the starter can run even if there's no worker.  Once the worker is available to do the work, the activity and workflow can resume, so the starter can complete.
+.
