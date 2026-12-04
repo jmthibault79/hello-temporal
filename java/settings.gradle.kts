@@ -11,4 +11,4 @@ plugins {
 }
 
 rootProject.name = "temporal-hello-world"
-include("app", "list", "utilities", "temporal-quickstart")
+include("app", "list", "utilities", "quickstart")
