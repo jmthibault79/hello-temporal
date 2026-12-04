@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: "gradle"
+    directory: "/java"
+    schedule:
+      interval: "weekly"
+    groups:
+      # temporal-sdk and temporal-testing should move in lockstep
+      temporal:
+        patterns:
+          - "io.temporal:*"
