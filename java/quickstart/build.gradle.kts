@@ -3,9 +3,9 @@ plugins {
 }
 
 dependencies {
-    implementation("io.temporal:temporal-sdk:1.40.0")
+    implementation("io.temporal:temporal-sdk:1.41.1")
     runtimeOnly("ch.qos.logback:logback-classic:1.5.18")
-    testImplementation("io.temporal:temporal-testing:1.40.0")
+    testImplementation("io.temporal:temporal-testing:1.41.1")
 }
 
 tasks.register<JavaExec>("runWorker") {
