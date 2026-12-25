@@ -4,7 +4,7 @@ plugins {
 
 dependencies {
     implementation("io.temporal:temporal-sdk:1.41.1")
-    runtimeOnly("ch.qos.logback:logback-classic:1.6.8")
+    runtimeOnly("ch.qos.logback:logback-classic:1.6.10")
     testImplementation("io.temporal:temporal-testing:1.41.1")
 }
 
